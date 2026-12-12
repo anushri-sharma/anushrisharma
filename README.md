@@ -30,7 +30,7 @@ Open to opportunities in Cloud Engineering, Cloud Support, AWS Cloud Engineer an
 **Practices:** Agile/Scrum, SDLC\
 **Operating Systems:** Linux command line, Windows, system resource checks\
 **Databases:** PostgreSQL, SQL, MySQL\
-**Tools**: Git, GitHub, pytest, GitHub Actions and Terraform fundamentals
+**Tools**: Git, GitHub, pytest, GitHub Actions and Terraform 
 
 ---
 
